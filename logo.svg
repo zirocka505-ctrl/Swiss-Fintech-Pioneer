@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <pattern id="grid" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="rgba(201,168,76,0.06)" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="fade" cx="50%" cy="50%" r="60%">
+      <stop offset="0%"   stop-color="white" stop-opacity="0"/>
+      <stop offset="100%" stop-color="black" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#grid)"/>
+  <rect width="1440" height="900" fill="url(#fade)" style="mix-blend-mode:multiply"/>
+  <circle cx="200"  cy="200"  r="320" fill="none" stroke="rgba(201,168,76,0.05)" stroke-width="1"/>
+  <circle cx="1240" cy="700"  r="260" fill="none" stroke="rgba(201,168,76,0.05)" stroke-width="1"/>
+  <circle cx="720"  cy="450"  r="440" fill="none" stroke="rgba(201,168,76,0.03)" stroke-width="1"/>
+  <circle cx="720"  cy="450"  r="300" fill="none" stroke="rgba(201,168,76,0.03)" stroke-width="1"/>
+</svg>
